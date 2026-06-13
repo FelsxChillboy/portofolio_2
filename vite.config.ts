@@ -15,7 +15,7 @@ export default defineConfig({
       webp: { quality: 80, lossless: false },
     }),
   ],
-  base: '/',
+  base: '/portofolio_2/',
 
   build: {
     // ── Target modern browsers for smaller output ──────────────
